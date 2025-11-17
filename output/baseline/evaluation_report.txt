@@ -1,0 +1,26 @@
+==================================================
+FINAL REPORT FOR MODEL DECISION TREE ON THE TEST SET
+==================================================
+
+--- 1. Performance Metrics (Threshold-Independent) ---
+ROC-AUC: 0.9336
+PR-AUC (Average Precision): 0.8144
+
+--- 2. Performance at Optimal Threshold ---
+Best threshold: 0.6539
+Classification report at best threshold:
+              precision    recall  f1-score   support
+
+           0       0.94      0.88      0.91      7500
+           1       0.70      0.83      0.76      2500
+
+    accuracy                           0.87     10000
+   macro avg       0.82      0.85      0.83     10000
+weighted avg       0.88      0.87      0.87     10000
+
+--- 3. Business Value Metrics (Top-K Ranking) ---
+Recall@Top20% (Gain): 65.56%
+Lift@Top20%: 3.28
+
+--- 4. Model Reliability ---
+--- 5. Model Interpretation ---

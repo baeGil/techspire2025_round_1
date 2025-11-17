@@ -1,0 +1,26 @@
+==================================================
+FINAL REPORT FOR MODEL LIGHTGBM ON THE TEST SET
+==================================================
+
+--- 1. Performance Metrics (Threshold-Independent) ---
+ROC-AUC: 0.9846
+PR-AUC (Average Precision): 0.9582
+
+--- 2. Performance at Optimal Threshold ---
+Best threshold: 0.5768
+Classification report at best threshold:
+              precision    recall  f1-score   support
+
+           0       0.97      0.95      0.96      7500
+           1       0.86      0.91      0.88      2500
+
+    accuracy                           0.94     10000
+   macro avg       0.91      0.93      0.92     10000
+weighted avg       0.94      0.94      0.94     10000
+
+--- 3. Business Value Metrics (Top-K Ranking) ---
+Recall@Top20% (Gain): 75.88%
+Lift@Top20%: 3.79
+
+--- 4. Model Reliability ---
+--- 5. Model Interpretation ---
