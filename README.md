@@ -5,19 +5,19 @@ This project focuses on predicting customer churn for a e-commerce company using
 
 ### Project Structure
 ```
-├── data/                  # Directory containing the dataset
-├── notebooks/             # Jupyter notebooks for analysis and modeling
-│   ├── eda.ipynb          # Exploratory Data Analysis
-│   ├── baseline.ipynb     # Baseline model implementation, Decision Tree
+├── data/                          # Directory containing the dataset
+├── notebooks/                     # Jupyter notebooks for analysis and modeling
+│   ├── eda.ipynb                  # Exploratory Data Analysis
+│   ├── baseline.ipynb             # Baseline model implementation, Decision Tree
 │   ├── feature_engineering.ipynb  # Feature engineering experiments
-│   ├── lightgbm.ipynb     # LightGBM model development
-│   └── xgboost.ipynb      # XGBoost model development
-├── output/                # Output files including models and evaluate results, figures, reports, etc.
-├── src/                   # Helper functions
-│   ├── feature.py         # Feature engineering utilities
-│   ├── model_evaluation.py # Model evaluation metrics and utilities
-│   ├── model_utils.py     # Model saving, loading utilities
-│   └── preprocessing.py   # Data preprocessing utilities
+│   ├── lightgbm.ipynb             # LightGBM model development
+│   └── xgboost.ipynb              # XGBoost model development
+├── output/                        # Output files including models and evaluate results, figures, reports, etc.
+├── src/                           # Helper functions
+│   ├── feature.py                 # Feature engineering utilities
+│   ├── model_evaluation.py        # Model evaluation metrics and utilities
+│   ├── model_utils.py             # Model saving, loading utilities
+│   └── preprocessing.py           # Data preprocessing utilities
 ```
 
 #### Prerequisites
